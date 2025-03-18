@@ -10,7 +10,7 @@ import figma from "./figma.png";
 import git from "./git.png";
 import logo_mysql from "./logo_mysql.png";
 import right_arrow_white from "./right-arrow-white.png";
-import logo_dele from "./logo_dele.jpg";
+import logo from "./logo.png";
 import logo_dele4 from "./logo_dele4.png";
 import mail_icon from "./mail_icon.png";
 import mail_icon_dark from "./mail_icon_dark.png";
@@ -48,7 +48,7 @@ export const assets = {
   git,
   logo_mysql,
   right_arrow_white,
-  logo_dele,
+  logo,
   logo_dele4,
   mail_icon,
   mail_icon_dark,

@@ -7,7 +7,7 @@ const Footer = ({ isDarkMode }) => {
     <div className="mt-20">
       <div className="text-center">
         <Image
-          src={isDarkMode ? assets.logo_dele4 : assets.logo_dele}
+          src={isDarkMode ? assets.logo_dele4 : assets.logo}
           alt=""
           className="w-36 mx-auto mb-2"
         />

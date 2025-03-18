@@ -35,7 +35,7 @@ const Navbar = ({ isDarkMode, setIsDarkMode }) => {
       >
         <a href="#top">
           <Image
-            src={isDarkMode ? assets.logo_dele4 : assets.logo_dele}
+            src={isDarkMode ? assets.logo_dele4 : assets.logo}
             alt=""
             className="w-28 cursor-pointer mr-14"
           />
