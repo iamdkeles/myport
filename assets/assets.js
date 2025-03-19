@@ -28,7 +28,7 @@ import close_black from "./close-black.png";
 import close_white from "./close-white.png";
 import web_icon from "./web-icon.png";
 import mobile_icon from "./mobile-icon.png";
-import ui_icon from "./ui-icon.png";
+import backend_icon from "./backend_icon.png";
 import graphics_icon from "./graphics-icon.png";
 import right_arrow from "./right-arrow.png";
 import send_icon from "./send-icon.png";
@@ -66,7 +66,7 @@ export const assets = {
   close_white,
   web_icon,
   mobile_icon,
-  ui_icon,
+  backend_icon,
   graphics_icon,
   right_arrow,
   send_icon,
@@ -91,8 +91,8 @@ export const workData = [
     bgImage: "/work-3.png",
   },
   {
-    title: "UI/UX designing",
-    description: "UI/UX Design",
+    title: "Backend Dev",
+    description: "Java (Spring Boot)",
     bgImage: "/work-4.png",
   },
 ];
@@ -112,10 +112,10 @@ export const serviceData = [
     link: "",
   },
   {
-    icon: assets.ui_icon,
-    title: "UI/UX design",
+    icon: assets.backend_icon,
+    title: "Backend Developer",
     description:
-      "UI/UX design focuses on creating a seamless user experience...",
+      "A Backend Developer builds APIs, manages databases, and ensures security....",
     link: "",
   },
   {
