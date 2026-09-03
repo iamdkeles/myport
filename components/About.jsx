@@ -49,12 +49,17 @@ const About = ({ isDarkMode }) => {
           className="flex-1"
         >
           <p className="mb-10 max-w-2xl font-Ovo">
-            I am a recent graduate exploring software development based on what
-            I’ve learned so far. I have experience with HTML, CSS, JavaScript,
-            and React (Next.js & Tailwind CSS) for front-end development, as
-            well as Core Java and Spring Boot for building RESTful APIs. I’m
-            passionate about learning, solving problems, and improving my skills
-            to build efficient software solutions.
+            I'm a backend-focused software developer specializing in Java,
+            Spring Boot, and MySQL. I enjoy designing and building reliable REST
+            APIs, backend services, database-driven applications, and secure
+            systems. My experience includes developing applications with Spring
+            Boot, Spring Data JPA, Hibernate, Spring Security, and MySQL, with a
+            strong focus on clean architecture, database design, API
+            development, and maintainable code. I also have experience with
+            React, Next.js, TypeScript, and Tailwind CSS, which allows me to
+            understand and collaborate across the full application stack.
+            Currently, I'm deepening my expertise in backend engineering, system
+            design, cloud technologies, and AI-powered applications.
           </p>
           <motion.ul
             initial={{ opacity: 0 }}

@@ -5,13 +5,13 @@ import { motion } from "motion/react";
 
 const Header = ({ isDarkMode }) => {
   return (
-    <div className="w-11/12 max-w-3xl text-center mx-auto h-screen flex flex-col items-center justify-center gap-4">
+    <div className="w-11/12 max-w-3xl text-center mx-auto min-h-screen pt-24 flex flex-col items-center justify-center gap-4">
       <motion.div
         initial={{ scale: 0 }}
         whileInView={{ scale: 1 }}
         transition={{ duration: 0.8, type: "spring", stiffness: 100 }}
       >
-        <Image src={assets.dele2} alt="" className="rounded-full w-32" />
+        <Image src={assets.dele2} alt="Oladele Ebenezer Olabiyi" className="rounded-full w-32 h-32 object-cover" />
       </motion.div>
       <motion.h3
         initial={{ y: -20, opacity: 0 }}
@@ -36,10 +36,14 @@ const Header = ({ isDarkMode }) => {
         transition={{ duration: 0.6, delay: 0.7 }}
         className="max-w-2xl mx-auto font-Ovo"
       >
-        I am a software developer from Lagos State, Nigeria, Graduated from New
-        Horizons Computer Learning Center Ikeja, Lagos State, Nigeria with the
-        knowledge of HTML, CSS, JavaScript, React(NextJS & TailwindCSS) Basic
-        Core Java & Spring Boot for RESTful APIs
+        I’m a backend-focused software developer from Lagos State, Nigeria, and
+        a graduate of New Horizons Computer Learning Center, Ikeja, Lagos. I
+        specialize in Java, Spring Boot, and MySQL, with a focus on building
+        RESTful APIs, backend services, and database-driven applications. I also
+        have experience with React, Next.js, and Tailwind CSS, giving me a solid
+        foundation in full-stack development. I’m passionate about building
+        clean, reliable, and scalable backend systems while continuously
+        expanding my expertise in modern software engineering.
       </motion.p>
       <div className="flex flex-col sm:flex-row items-center gap-4 mt-4">
         <motion.a

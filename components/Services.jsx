@@ -34,11 +34,11 @@ const Services = () => {
         transition={{ duration: 0.5, delay: 0.7 }}
         className="text-center max-w-2xl mx-auto mt-5 mb-12 font-Ovo"
       >
-        I specialize in front-end development with React (Next.js & Tailwind
-        CSS) and back-end development using Java & Spring Boot to build
-        scalable, full-stack solutions. I focus on creating responsive UIs,
-        integrating seamless APIs, and optimizing performance for efficient
-        software.
+        I'm a backend-focused software developer specializing in Java, Spring
+        Boot, and MySQL. I enjoy designing and building reliable REST APIs,
+        backend services, database-driven applications, and secure systems. I
+        build secure, scalable, and reliable backend applications and REST APIs
+        using Java, Spring Boot, and MySQL.
       </motion.p>
       <motion.div
         initial={{ opacity: 0 }}
